@@ -1,0 +1,40 @@
+.footer {
+    border-top: 1px solid rgba(79, 195, 247, 0.08);
+    padding: 2rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    background: linear-gradient(135deg, #4fc3f7, #7c4dff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.text {
+    font-size: 0.78rem;
+    color: var(--muted);
+}
+
+.links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.links a {
+    font-size: 0.78rem;
+    color: var(--muted);
+    transition: color 0.2s;
+}
+
+.links a:hover {
+    color: var(--accent);
+}

@@ -1,0 +1,131 @@
+.skills {
+    padding: 7rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+}
+
+.label span {
+    display: block;
+    width: 30px;
+    height: 1px;
+    background: var(--accent);
+}
+
+.title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: var(--text);
+    margin-bottom: 3rem;
+    line-height: 1.05;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.group {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 1.75rem;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.group:hover {
+    border-color: rgba(79, 195, 247, 0.35);
+    transform: translateY(-3px);
+}
+
+.groupLabel {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+}
+
+.pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.pills span {
+    font-size: 0.8rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: var(--muted);
+    transition: all 0.2s;
+    cursor: default;
+}
+
+.pills span:hover {
+    background: rgba(79, 195, 247, 0.08);
+    border-color: rgba(79, 195, 247, 0.25);
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
+/* Certifications */
+.certRow {
+    display: flex;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.cert {
+    flex: 1;
+    min-width: 240px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.25rem 1.5rem;
+    font-size: 1.5rem;
+    transition: border-color 0.3s;
+}
+
+.cert:hover {
+    border-color: rgba(79, 195, 247, 0.35);
+}
+
+.certName {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #c8dff0;
+    margin-bottom: 0.2rem;
+}
+
+.certOrg {
+    font-size: 0.75rem;
+    color: var(--muted);
+}
+
+@media (max-width: 768px) {
+    .skills {
+        padding: 5rem 1.5rem;
+    }
+}
