@@ -43,7 +43,7 @@ export default function Contact() {
                 </p>
                 <div className={styles.contactLinks}>
                     <a href="mailto:lalityelane94@gmail.com">✉ lalityelane94@gmail.com</a>
-                    <a href="https://linkedin.com/in/lalit-yelane" target="_blank" rel="noopener noreferrer">in LinkedIn</a>
+                    <a href="www.linkedin.com/in/lalit-yelane-a24b62379" target="_blank" rel="noopener noreferrer">in LinkedIn</a>
                     <a href="tel:+919307095983">📞 +91 9307095983</a>
                 </div>
             </div>

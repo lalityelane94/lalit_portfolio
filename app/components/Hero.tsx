@@ -3,6 +3,7 @@ import styles from './Hero.module.css'
 export default function Hero() {
     return (
         <section id="hero" className={styles.hero}>
+
             <div className={styles.content}>
 
                 <div className={styles.eyebrow}>
@@ -15,7 +16,7 @@ export default function Hero() {
                     <span>Yelane.</span>
                 </h1>
 
-                <p className={styles.role}>Frontend & Software Developer</p>
+                <p className={styles.role}>Frontend &amp; Software Developer</p>
 
                 <p className={styles.desc}>
                     I build at the intersection of AI and the web.
@@ -28,19 +29,6 @@ export default function Hero() {
                     <a href="#contact" className={styles.btnSecondary}>Get In Touch</a>
                 </div>
 
-            </div>
-
-            <div className={styles.visual}>
-                <div className={`${styles.ring} ${styles.ring1}`}>
-                    <div className={`${styles.dot} ${styles.dotBlue}`} />
-                </div>
-                <div className={`${styles.ring} ${styles.ring2}`}>
-                    <div className={`${styles.dot} ${styles.dotPurple}`} />
-                </div>
-                <div className={`${styles.ring} ${styles.ring3}`}>
-                    <div className={`${styles.dot} ${styles.dotPink}`} />
-                </div>
-                <div className={styles.avatar}>L</div>
             </div>
 
         </section>

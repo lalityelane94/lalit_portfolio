@@ -12,19 +12,21 @@
 }
 
 .nav.scrolled {
-    background: rgba(5, 10, 20, 0.85);
-    backdrop-filter: blur(18px);
+    background: rgba(0, 0, 0, 0.88);
+    backdrop-filter: blur(20px);
     padding: 1rem 3rem;
     border-bottom: 1px solid var(--border);
+    box-shadow: 0 1px 30px rgba(185, 54, 8, 0.15);
 }
 
 .logo {
     font-family: 'Syne', sans-serif;
     font-weight: 800;
     font-size: 1.3rem;
-    background: linear-gradient(135deg, #4fc3f7, #7c4dff);
+    background: linear-gradient(135deg, #ffc247, #e85b0c);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
 .links {
